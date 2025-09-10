@@ -1,0 +1,121 @@
+/* Basic Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+  color: #2c3e50;
+  font-weight: 600;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Container & Section Styles */
+.user-management-container, .transaction-container {
+  border: 1px solid #e0e0e0;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  background-color: #fafafa;
+}
+
+/* Form Styles */
+.user-form, .transaction-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  flex-grow: 1;
+  padding: 12px;
+  border: 1px solid #bdc3c7;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+button {
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+/* Select Dropdown */
+.user-select {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Transaction List */
+.transaction-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.transaction-list li {
+  background-color: #ecf0f1;
+  padding: 12px 15px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.transaction-list li span:last-child {
+  font-weight: bold;
+}
+
+/* Summary Section */
+.summary-section p {
+  font-size: 1.1em;
+  margin: 8px 0;
+  padding-left: 10px;
+  border-left: 4px solid #3498db;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .user-form, .transaction-form {
+    flex-direction: column;
+  }
+  input, select, button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
